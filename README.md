@@ -1,3 +1,6 @@
+<p align="center">
+  <img src=".Banner.jpg" alt="Software Engineering, Systems & Finance Banner" width="100%">
+</p>
 # Hi, I'm Leonardo Ayala Fajardo
 
 Systems Engineering student passionate about technology and committed to continuous learning.

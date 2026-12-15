@@ -1,5 +1,5 @@
 <p align="center">
-  <img src=".Banner.jpeg" alt="Software Engineering, Systems & Finance Banner" width="100%">
+  <img src="Banner.jpeg" alt="Software Engineering, Systems & Finance Banner" width="100%">
 </p>
 # Hi, I'm Leonardo Ayala Fajardo
 
